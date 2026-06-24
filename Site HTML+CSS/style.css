@@ -1,0 +1,93 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000000;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+.fav {
+    color: white;
+    text-align: center;
+}
+h1 {
+    font-size: 300%;
+}
+
+/* GRID */
+
+.box {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+/* FLEXBOX */
+
+.box2 {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.curti {
+    border: 5px;
+    border-style: solid;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgba(0, 255, 0, 0.2);
+    border-color: rgb(0, 255, 0);
+    margin: 20px;
+}
+
+.images {
+    text-align: center;
+}
+
+.games {
+    font-size: 200%;
+}
+
+.gusmao {
+    border: 5px;
+    border-style: solid;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgba(0, 0, 255, 0.2);
+    border-color: rgb(0, 0, 255);
+    margin: 20px;
+}
+
+.luiz {
+    border: 5px;
+    border-style: solid;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgba(255, 0, 0, 0.2);
+    border-color: rgb(255, 0, 0);
+    margin: 20px;
+}
+
+.nome {
+    animation: passar 8s linear infinite;
+    text-decoration: underline overline;
+}
+
+@keyframes passar {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(80%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
